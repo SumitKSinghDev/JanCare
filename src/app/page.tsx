@@ -400,7 +400,7 @@ export default function LandingPage() {
               { title: "Offline-First", mr: "ऑफलाईन सक्षम", icon: WifiOff, desc: "IndexedDB local sync" },
               { title: "AI Assistant", mr: "AI सहाय्यक", icon: Brain, desc: "Gemini clinical navigation" },
               { title: "Real Video Consult", mr: "खरी व्हिडिओ सल्लामसलत", icon: Video, desc: "Daily.co integration" },
-              { title: "Secure & Private", mr: "सुरक्षित आणि खाजगी", icon: Shield, desc: "ABDM gateway authorized" }
+              { title: "Secure & Private", mr: "सुरक्षित आणि खाजगी", icon: Shield, desc: "ABDM & FHIR Architecture" }
             ].map((banner, idx) => (
               <div key={idx} className="bg-white/80 border border-border-brand p-4 rounded-2xl shadow-xs flex items-center gap-3">
                 <div className="p-2.5 rounded-xl bg-soft-blue text-primary">
@@ -421,11 +421,11 @@ export default function LandingPage() {
       <section className="bg-white border-y border-border-brand py-6 relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
           {[
-            { metric: "36", label: "Districts", icon: MapPin },
-            { metric: "6", label: "Divisions", icon: Layers },
-            { metric: "5000+", label: "Healthcare Facilities", icon: HospitalSymbol },
-            { metric: "150K+", label: "Health Workers", icon: Users },
-            { metric: "10M+", label: "Lives Impacted", icon: Heart }
+            { metric: "100%", label: "Offline-First Resilience", icon: WifiOff },
+            { metric: "< 5 Min", label: "Golden Hour Triage", icon: Activity },
+            { metric: "14-Digit", label: "ABHA & FHIR Ready", icon: Shield },
+            { metric: "₹0 CapEx", label: "Frontline ASHA Kit", icon: Smartphone },
+            { metric: "36 Districts", label: "Maharashtra Target Scope", icon: MapPin }
           ].map((stat, idx) => (
             <div key={idx} className="flex flex-col items-center space-y-1">
               <div className="text-lg font-extrabold text-deep-blue flex items-center gap-1.5 justify-center">
@@ -843,7 +843,7 @@ export default function LandingPage() {
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
               { title: "Secure Records", desc: "All patient health records are secured utilizing symmetric encryption before storage in MongoDB." },
-              { title: "Consent Framework", desc: "ABHA patient data sharing requires explicit OTP validation under the ABDM gateway rules." },
+              { title: "Consent Framework", desc: "ABHA patient data sharing requires explicit OTP validation under ABDM consent & privacy guidelines." },
               { title: "Role-Based Access", desc: "Strict compartmentalization: ASHA, Doctors, and Admins can only view records authorized to their roles." },
               { title: "Audit Trails", desc: "Every login, data sync, vital check, and clinical edit is logged to an immutable security audit database." },
               { title: "Privacy Safeguards", desc: "Maintains secure clinical boundaries; generic pharmacy logs never expose patient names or mobile phone details." },
